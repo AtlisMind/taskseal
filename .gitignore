@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.tmp*/
+build/
+dist/
+.coverage
+TASKSEAL_HANDOFF.md
