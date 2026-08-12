@@ -16,7 +16,7 @@ TaskSeal addresses operational-state loss across long Codex tasks, compaction, i
 
 | Metric | Value |
 |---|---:|
-| Releases | 0 public |
+| Releases | 1 public (`v0.1.0`) |
 | Stars | 0 |
 | Forks | 0 |
 | Downloads | 0 |
@@ -28,9 +28,8 @@ TaskSeal addresses operational-state loss across long Codex tasks, compaction, i
 
 ## Maintainer activity
 
-Initial local MVP prepared on 2026-08-12. Public activity: Not yet.
+Initial local MVP prepared and `v0.1.0` published on 2026-08-12. Cross-platform CI is active on Windows, macOS, and Ubuntu.
 
 ## Application readiness
 
 Not yet. The project first needs real users, public releases, sustained maintenance, external feedback, and contributor activity.
-
